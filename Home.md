@@ -9,3 +9,4 @@ Welcome to the goutils wiki!
 [[/images/8ZTOIH(2MVS1CM(9KO8{@WA.jpg|align=right]]
 [[/images/28M@3M~SQRBB1B55ML9M3B0.gif|align=right]]
 
+![test](https://raw.githubusercontent.com/wiki/cxjava/goutils/images/~60X%40ZVVBE7DLGTFSQNEYMF.jpg)
