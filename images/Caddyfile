@@ -1,0 +1,4 @@
+vv.imking.cf {
+	gzip
+	header / Server "Tengine"
+}
