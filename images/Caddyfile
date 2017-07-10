@@ -2,5 +2,9 @@ vv.imking.cf {
 	gzip
 	header / Server "Tengine"
 	header / X-Powered-By "PHP/7.2.0"
-	proxy / localhost:1380
+	proxy / :1380 {
+        header_upstream Host {host}
+        header_upstream X-Real-IP {remote}
+        header_upstream X-Forwarded-For {remote}
+	}
 }
