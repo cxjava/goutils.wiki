@@ -1,8 +1,10 @@
 vv.imking.cf {
 	gzip
+	root static
 	header / Server "Tengine"
 	header / X-Powered-By "PHP/7.2.0"
 	proxy / :1380 {
+		except /css /images
         header_upstream Host {host}
         header_upstream X-Real-IP {remote}
         header_upstream X-Forwarded-For {remote}
