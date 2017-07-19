@@ -10,3 +10,9 @@ vv.imking.cf {
         header_upstream X-Forwarded-For {remote}
 	}
 }
+
+pqix.net {
+	gzip
+	root pqix
+	header / Server "Tengine"
+}
