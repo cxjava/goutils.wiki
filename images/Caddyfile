@@ -11,7 +11,7 @@ vv.imking.cf {
 	}
 }
 
-pqix.net {
+www.pqix.net {
 	gzip
 	root pqix
 	header / Server "Tengine"
