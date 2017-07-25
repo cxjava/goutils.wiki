@@ -4,8 +4,10 @@ vv.imking.cf {
 	header / Server "Tengine"
 	header / X-Powered-By "PHP/7.2.0"
 	proxy / :1380 {
-		except /css /images
+		except /assets /static /css /images /favicon.ico /favicon.png /robots.txt
         header_upstream Host {host}
+        header_upstream X-Forwarded-Host {host}
+        header_upstream X-Forwarded-Server {host}
         header_upstream X-Real-IP {remote}
         header_upstream X-Forwarded-For {remote}
 	}
