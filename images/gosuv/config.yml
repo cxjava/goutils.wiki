@@ -1,0 +1,8 @@
+server:
+  httpauth:
+    enabled: false
+    username: ""
+    password: ""
+  addr: 127.0.0.1:11313
+client:
+  server_url: http://localhost:11313

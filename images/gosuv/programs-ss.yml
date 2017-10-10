@@ -1,0 +1,21 @@
+- name: shadowsocks_poly1305_8
+  command: /home/ec2-user/shadowsocks/shadowsocks-server -s ss://AEAD_CHACHA20_POLY1305:Nv7bfUrQDsv0N2Z6YZTw7A==@:48888
+  environ: []
+  directory: /home/ec2-user/shadowsocks
+  start_auto: true
+  start_retries: 3
+  user: ec2-user
+- name: shadowsocks_gcm_9
+  command: /home/ec2-user/shadowsocks/shadowsocks-server -s ss://AEAD_AES_256_GCM:Q_UADmSs0NmDJDeFs0PJrw==@:49999
+  environ: []
+  directory: /home/ec2-user/shadowsocks
+  start_auto: true
+  start_retries: 3
+  user: ec2-user
+- name: shadowsocks_chacha20_7
+  command: /home/ec2-user/shadowsocks/shadowsocks-server -s ss://CHACHA20:ASs_0Nm_DJDe_FsJA@:47777
+  environ: []
+  directory: /home/ec2-user/shadowsocks
+  start_auto: true
+  start_retries: 3
+  user: ec2-user
