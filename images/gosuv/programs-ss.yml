@@ -1,60 +1,60 @@
-- name: shadowsocks_poly1305_8
+- name: ss_go_poly1305_48
   command: /home/ec2-user/shadowsocks/shadowsocks-server -s ss://AEAD_CHACHA20_POLY1305:Nv7bfUrQDsv0N2Z6YZTw7A==@:48888
   environ: []
   directory: /home/ec2-user/shadowsocks
   start_auto: true
   start_retries: 3
   user: ec2-user
-- name: shadowsocks_gcm_9
+- name: ss_go_gcm_49
   command: /home/ec2-user/shadowsocks/shadowsocks-server -s ss://AEAD_AES_256_GCM:Q_UADmSs0NmDJDeFs0PJrw==@:49999
   environ: []
   directory: /home/ec2-user/shadowsocks
   start_auto: true
   start_retries: 3
   user: ec2-user
-- name: shadowsocks_chacha20_7
+- name: ss_go_chacha20_47
   command: /home/ec2-user/shadowsocks/shadowsocks-server -s ss://CHACHA20:ASs_0Nm_DJDe_FsJA@:47777
   environ: []
   directory: /home/ec2-user/shadowsocks
   start_auto: true
   start_retries: 3
   user: ec2-user
-- name: shadowsocks_rust_gcm_59
+- name: ss_rust_gcm_59
   command: /home/ec2-user/shadowsocks/shadowsocks-rust  -m aes-256-gcm -k Q_UADmSs0NmDJDeFs0PJrw== -s 0.0.0.0:59999
   environ: []
   directory: /home/ec2-user/shadowsocks
   start_auto: true
   start_retries: 3
   user: ec2-user
-- name: shadowsocks_rust_poly1305_58
+- name: ss_rust_poly1305_58
   command: /home/ec2-user/shadowsocks/shadowsocks-rust  -m chacha20-ietf-poly1305 -k Nv7bfUrQDsv0N2Z6YZTw7A== -s 0.0.0.0:58888
   environ: []
   directory: /home/ec2-user/shadowsocks
   start_auto: true
   start_retries: 3
   user: ec2-user
-- name: shadowsocks_rust_chacha20_57
+- name: ss_rust_chacha20_57
   command: /home/ec2-user/shadowsocks/shadowsocks-rust  -m chacha20 -k ASs_0Nm_DJDe_FsJA -s 0.0.0.0:57777
   environ: []
   directory: /home/ec2-user/shadowsocks
   start_auto: true
   start_retries: 3
   user: ec2-user
-- name: obfs-60009
+- name: obfs_60009
   command: /home/ec2-user/shadowsocks/obfs-server -s 0.0.0.0 -p 60009 --obfs http -r 127.0.0.1:59999
   environ: []
   directory: /home/ec2-user/shadowsocks
   start_auto: true
   start_retries: 3
   user: ec2-user
-- name: obfs-60008
+- name: obfs_60008
   command: /home/ec2-user/shadowsocks/obfs-server -s 0.0.0.0 -p 60008 --obfs http -r 127.0.0.1:58888
   environ: []
   directory: /home/ec2-user/shadowsocks
   start_auto: true
   start_retries: 3
   user: ec2-user
-- name: obfs-60007
+- name: obfs_60007
   command: /home/ec2-user/shadowsocks/obfs-server -s 0.0.0.0 -p 60007 --obfs http -r 127.0.0.1:57777
   environ: []
   directory: /home/ec2-user/shadowsocks
