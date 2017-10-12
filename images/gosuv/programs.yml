@@ -4,18 +4,18 @@
   directory: /root/caddy
   start_auto: true
   start_retries: 3
-  user: ec2-user
+  user: root
 - name: domain
   command: /root/domain/domain
   environ: []
   directory: /root/domain
   start_auto: true
   start_retries: 3
-  user: ec2-user
+  user: root
 - name: offer
   command: /root/offer/offer
   environ: []
   directory: /root/offer
   start_auto: true
   start_retries: 3
-  user: ec2-user
+  user: root
