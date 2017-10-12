@@ -40,3 +40,24 @@
   start_auto: true
   start_retries: 3
   user: ec2-user
+- name: obfs-60009
+  command: /home/ec2-user/shadowsocks/obfs-server -s 0.0.0.0 -p 60009 --obfs http -r 127.0.0.1:59999
+  environ: []
+  directory: /home/ec2-user/shadowsocks
+  start_auto: true
+  start_retries: 3
+  user: ec2-user
+- name: obfs-60008
+  command: /home/ec2-user/shadowsocks/obfs-server -s 0.0.0.0 -p 60008 --obfs http -r 127.0.0.1:58888
+  environ: []
+  directory: /home/ec2-user/shadowsocks
+  start_auto: true
+  start_retries: 3
+  user: ec2-user
+- name: obfs-60007
+  command: /home/ec2-user/shadowsocks/obfs-server -s 0.0.0.0 -p 60007 --obfs http -r 127.0.0.1:57777
+  environ: []
+  directory: /home/ec2-user/shadowsocks
+  start_auto: true
+  start_retries: 3
+  user: ec2-user
