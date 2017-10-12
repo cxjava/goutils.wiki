@@ -1,21 +1,21 @@
 - name: caddy
-  command: /home/ec2-user/caddy/caddy
+  command: /root/caddy/caddy
   environ: []
-  directory: /home/ec2-user/caddy
+  directory: /root/caddy
   start_auto: true
   start_retries: 3
   user: ec2-user
 - name: domain
-  command: /home/ec2-user/echo/echome
+  command: /root/domain/domain
   environ: []
-  directory: /home/ec2-user/echo
+  directory: /root/domain
   start_auto: true
   start_retries: 3
   user: ec2-user
 - name: offer
-  command: /home/ec2-user/of/offer
+  command: /root/offer/offer
   environ: []
-  directory: /home/ec2-user/of
+  directory: /root/offer
   start_auto: true
   start_retries: 3
   user: ec2-user
