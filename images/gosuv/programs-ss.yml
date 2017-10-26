@@ -68,3 +68,10 @@
   start_auto: true
   start_retries: 3
   user: root
+- name: caddy
+  command: /root/caddy/caddy
+  environ: []
+  directory: /root/caddy
+  start_auto: true
+  start_retries: 3
+  user: root
