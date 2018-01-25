@@ -1,8 +1,11 @@
 vv.imking.cf {
 	gzip
 	root static
-	header / Server "Tengine"
-	header / X-Powered-By "PHP/7.2.0"
+    header / {
+        Strict-Transport-Security "max-age=31536000;"
+        Server "Tengine"
+        X-Powered-By "PHP/7.2.0"
+    }
 	proxy / :1380 {
 		except /assets /static /css /images /favicon.ico /favicon.png /robots.txt
         header_upstream Host {host}
@@ -16,5 +19,9 @@ vv.imking.cf {
 www.pqix.net {
 	gzip
 	root pqix
-	header / Server "Tengine"
+    header / {
+        Strict-Transport-Security "max-age=31536000;"
+        Server "Tengine"
+        X-Powered-By "PHP/7.2.0"
+    }
 }

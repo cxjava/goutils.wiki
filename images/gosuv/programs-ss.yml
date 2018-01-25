@@ -40,24 +40,10 @@
   start_auto: true
   start_retries: 3
   user: root
-- name: obfs_60009
-  command: /root/shadowsocks/obfs-server -s 0.0.0.0 -p 60009 --obfs http -r 127.0.0.1:59999
+- name: brook
+  command: /root/brook/brook server -l :60001 -p passw0rd1024
   environ: []
-  directory: /root/shadowsocks
-  start_auto: true
-  start_retries: 3
-  user: root
-- name: obfs_60008
-  command: /root/shadowsocks/obfs-server -s 0.0.0.0 -p 60008 --obfs http -r 127.0.0.1:58888
-  environ: []
-  directory: /root/shadowsocks
-  start_auto: true
-  start_retries: 3
-  user: root
-- name: obfs_60007
-  command: /root/shadowsocks/obfs-server -s 0.0.0.0 -p 60007 --obfs http -r 127.0.0.1:57777
-  environ: []
-  directory: /root/shadowsocks
+  directory: /root/brook
   start_auto: true
   start_retries: 3
   user: root
@@ -72,6 +58,13 @@
   command: /root/caddy/caddy
   environ: []
   directory: /root/caddy
+  start_auto: true
+  start_retries: 3
+  user: root
+- name: gost
+  command: /root/gost/gost -L=http2://:48888
+  environ: []
+  directory: /root/gost
   start_auto: true
   start_retries: 3
   user: root
