@@ -27,7 +27,7 @@
   start_retries: 3
   user: root
 - name: ss_rust_poly1305_58
-  command: /root/shadowsocks/shadowsocks-rust -m "chacha20-ietf-poly1305" -k "Nv7bfUrQDsv0N2Z6YZTw7A==" -s " 0.0.0.0:58888"
+  command: /root/shadowsocks/shadowsocks-rust -m "chacha20-ietf-poly1305" -k "Nv7bfUrQDsv0N2Z6YZTw7A==" -s "0.0.0.0:58888"
   environ: []
   directory: /root/shadowsocks
   start_auto: true
@@ -62,9 +62,16 @@
   start_retries: 3
   user: root
 - name: gost
-  command: /root/gost/gost -L=http2://:48888
+  command: /root/gost/gost -L=http2://:60004
   environ: []
   directory: /root/gost
+  start_auto: true
+  start_retries: 3
+  user: root
+- name: GoQuiet
+  command: /root/GoQuiet/gq-server-linux64 -r 127.0.0.1:58888 -c /root/GoQuiet/gqserver.json
+  environ: []
+  directory: /root/GoQuiet
   start_auto: true
   start_retries: 3
   user: root
