@@ -54,13 +54,6 @@
   start_auto: true
   start_retries: 3
   user: root
-- name: caddy
-  command: /root/caddy/caddy
-  environ: []
-  directory: /root/caddy
-  start_auto: true
-  start_retries: 3
-  user: root
 - name: gost
   command: /root/gost/gost -L=http2://:60004
   environ: []
@@ -69,7 +62,7 @@
   start_retries: 3
   user: root
 - name: GoQuiet
-  command: /root/GoQuiet/gq-server-linux64 -r 127.0.0.1:58888 -c /root/GoQuiet/gqserver.json
+  command: /root/GoQuiet/gq-server-linux64 -r 127.0.0.1:47777 -c /root/GoQuiet/gqserver.json
   environ: []
   directory: /root/GoQuiet
   start_auto: true
